@@ -28,4 +28,7 @@ A grocery billing management application with backend and frontend.
     cd grocery_backend
     python3 server.py
 
+4. Start running the Frontend
+    Move to index.html
+    Then run the Live Server
 
