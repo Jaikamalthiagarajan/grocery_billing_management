@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "grocery_management",
+			"path": "../../../grocery_management"
+		},
+		{
+			"name": "grocery_frontend",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "grocery_frontend"
+	}
+}
