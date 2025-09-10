@@ -16,7 +16,7 @@ A grocery billing management application with backend and frontend.
 ## Installation
 
 1. Clone the repository:
-   git clone https://github.com/Jaikamalthiagarajan/grocery_billing_system.git
+   git clone https://github.com/Jaikamalthiagarajan/grocery_billing_management.git
    cd grocery_management
    
 2. Create a virtual environment
